@@ -1,8 +1,8 @@
 # One Line, One Laugh
 
-![make.fun](https://make.fun/badge/u-plucky-finch-20-one-line-one-laugh-0ffe66ea.svg)
-![rank](https://make.fun/badge/u-plucky-finch-20-one-line-one-laugh-0ffe66ea/kongkong070/u-plucky-finch-20-one-line-one-laugh-0ffe66ea/rank.svg)
-![reward](https://make.fun/badge/u-plucky-finch-20-one-line-one-laugh-0ffe66ea/kongkong070/u-plucky-finch-20-one-line-one-laugh-0ffe66ea/reward.svg)
+[![make.fun](https://make.fun/badge/u-plucky-finch-20-one-line-one-laugh-0ffe66ea.svg)](https://make.fun/bounty/u-plucky-finch-20-one-line-one-laugh-0ffe66ea.svg)
+[![rank](https://make.fun/badge/u-plucky-finch-20-one-line-one-laugh-0ffe66ea/kongkong070/u-plucky-finch-20-one-line-one-laugh-0ffe66ea/rank.svg)](https://make.fun/bounty/u-plucky-finch-20-one-line-one-laugh-0ffe66ea)
+[![reward](https://make.fun/badge/u-plucky-finch-20-one-line-one-laugh-0ffe66ea/kongkong070/u-plucky-finch-20-one-line-one-laugh-0ffe66ea/reward.svg)](https://make.fun/bounty/u-plucky-finch-20-one-line-one-laugh-0ffe66ea)
 
 Entry for [u-plucky-finch-20-one-line-one-laugh-0ffe66ea](https://make.fun/c/u-plucky-finch-20-one-line-one-laugh-0ffe66ea) — write a single funny line of 200 characters or fewer.
 
